@@ -1,0 +1,9 @@
+You completed the introductory hands-on exercises and practiced running basic commands in the Linux terminal:
+
+Used echo to print “Hello LabEx”.
+Used whoami to check your current username (labex).
+Used id to view your user ID, group ID, and group memberships.
+Used id root to inspect the root account’s identity information.
+Used id -un to print the current username.
+What you learned
+You practiced entering commands and reading their output. In particular, whoami and id help you understand which user you are working as and what groups that user belongs to—useful context when learning about Linux permissions.
