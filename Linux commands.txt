@@ -7,3 +7,11 @@ Used id root to inspect the root account’s identity information.
 Used id -un to print the current username.
 What you learned
 You practiced entering commands and reading their output. In particular, whoami and id help you understand which user you are working as and what groups that user belongs to—useful context when learning about Linux permissions.
+
+Navigate: Use pwd to show your current directory and cd to move between directories.
+List files: Use ls to view directory contents. Options such as ls -l show details, and ls -a includes hidden files.
+Create: Use touch filename to create an empty file and mkdir directory to create a directory.
+Copy: Use cp source destination to copy a file. Use cp -r source_dir destination to copy a directory and its contents.
+Move or rename: Use mv source destination. Moving a file to a new name also renames it.
+Remove: Use rm filename to delete a file and rmdir directory to remove an empty directory.
+Be especially careful with rm: it can permanently delete files without a recovery option. To learn more about a command and its options, consult its manual page—for example, man ls.
